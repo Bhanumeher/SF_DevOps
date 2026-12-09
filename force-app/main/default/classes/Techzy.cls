@@ -30,3 +30,4 @@ public with sharing class Techzy {
         return c;
     }
 }
+// Sample Apex class created by Bhanu.

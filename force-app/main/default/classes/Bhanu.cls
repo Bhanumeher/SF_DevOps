@@ -6,4 +6,4 @@ public with sharing class Bhanu {
 // file created by bob.
 // we are covering git commands cherry-pick, rebase, merge, pull request, revert, reset, stash,and may more.
 
-// Techzy consultancy services
+// Techzy consluting services.

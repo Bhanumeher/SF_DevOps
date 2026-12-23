@@ -31,3 +31,7 @@ public with sharing class Techzy {
     }
 }
 // Sample Apex class created by bob.
+
+// Techzy consulting
+
+// created by superman
